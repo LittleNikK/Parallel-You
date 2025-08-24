@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Past Choices</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: #f9fafb;
+      color: #1f2937;
+      padding: 2rem;
+    }
+
+    h2 {
+      text-align: center;
+      color: #6b5ff9;
+
+      margin-bottom: 3rem;
+    }
+
+    .card-container {
+       display: grid;
+       grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+       gap: 1.5rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+       overflow: hidden;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin: 1rem 0 0.5rem;
+      color: #262931;
+    }
+
+    .card p {
+       padding: 0 1rem;
+       color: #1d2127;
+       font-size: 0.95rem;
+    }
+
+     .date {
+      margin: 0.5rem 0 1rem;
+      font-size: 0.85rem;
+      color: #6b7280;
+    }
+
+    .card button {
+      margin-bottom: 1rem;
+      padding: 0.6rem 2.2rem;
+      background: #5549ed;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .card button:hover {
+      background: #2d278a;
+    }
+
+    @media (max-width: 480px) {
+      h2 {
+        font-size: 1.3rem;
+      }
+      .card p {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h2>Past Choices</h2>
+
+  <div class="card-container">
+    <div class="card">
+      <img src="photos/wather.jpg" alt="Past Simulation 1">
+      <h3>Wather Simulation</h3>
+      <p>Explored climate patterns with predicted rainfall outcomes.</p>
+      <div class="date">Completed on: Aug 5, 2025</div>
+      <button>View</button>
+    </div>
+
+    <div class="card">
+      <img src="photos/traffic-flow.webp" alt="Past Simulation 2">
+      <h3>Traffic Flow</h3>
+      <p>Simulated heavy traffic to test alternate routes.</p>
+      <div class="date">Completed on: Aug 10, 2025</div>
+      <button>View</button>
+    </div>
+
+    <div class="card">
+      <img src="photos/market-analysis.png" alt="Past Simulation 3">
+      <h3>Market Anlysis</h3>
+      <p>Predicted stock trends based on simulated conditions.</p>
+      <div class="date">Completed on: Aug 12, 2025</div>
+      <button>View</button>
+    </div>
+
+    <div class="card">
+      <img src="photos/job-analysis.jpg" alt="Past Simulation 4">
+      <h3>Job Anlysis</h3>
+      <p>Tested virtual experiments on jobs.</p>
+      <div class="date">Completed on: Aug 14, 2025</div>
+      <button>View</button>
+    </div>
+  </div>
+</body>
+</html>

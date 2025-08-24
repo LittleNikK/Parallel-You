@@ -1,0 +1,225 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  }
+  
+  body {
+    background: hsl(210, 20%, 98%);
+    color: #1f2937;
+  }
+  
+  
+  .navbar {
+      background: #4338ca;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+  }
+  
+  .logo {
+    color: white;
+    font-size: 1.5rem;
+  }
+  
+  .navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+  }
+  
+  .navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .navbar a:hover{
+    text-decoration: underline;
+  }
+  
+
+  .sec1 {
+      text-align: center;
+      padding: 4rem 2rem;
+      background: linear-gradient(to right, #8688ec, #4338ca);
+      color: white;
+  }
+  
+  .sec1 h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .sec1 p {
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+  }
+  
+  .btn{
+       display: inline-block;
+       padding: 0.8rem 1.5rem;
+       background: white;
+       color: #4338ca;
+       border-radius: 6px;
+       text-decoration: none;
+       font-weight: bold;
+  }
+  
+  .btn:hover {
+    background: #f3f4f6;
+  }
+  
+ 
+  .sec2 {
+       display: flex;
+       justify-content: center;
+       gap: 2rem;
+       padding: 3rem 2rem;
+  }
+  
+  .card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    flex: 1;
+    max-width: 300px;
+    text-align: center;
+  }
+  
+  .card h3 {
+         margin-bottom: 1rem;
+         color: #4338ca;
+  }
+  
+  .card p {
+    color: #2f3338;
+  }
+
+  .actions {
+    text-align: center;
+    padding: 2rem;
+  }
+  
+  .actions h2 {
+    margin-bottom: 1rem;
+  }
+  
+  .action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .action-buttons button {
+     padding: 0.7rem 1.2rem;
+     border: none;
+     border-radius: 6px;
+     background: #4338ca;
+     color: white;
+     cursor: pointer;
+     font-weight: bold;
+  }
+
+  .recent h2 {
+    margin-bottom: 1rem;
+  }
+  
+  .recent li {
+      background: white;
+      margin-bottom: 0.8rem;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+
+  .recent {
+    padding: 2rem;
+  }
+
+  .recent ul{
+    list-style: none;
+  }
+
+  .sec3{
+          display: flex;
+          justify-content: center;
+          gap: 2rem;
+          padding: 1rem;
+  }
+
+     .card2{   
+        box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        padding: 1.5rem;
+        text-align: center;
+        max-width: 301px;
+        background: white;
+        border-radius: 13px;
+        flex: 1; 
+
+      }
+
+  .card2 h3{
+    margin-bottom: 2rem;
+    color: #6366f1;
+  }
+
+  /* --------------------------------- */
+
+  @media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+     .navbar ul {
+        flex-direction: column;
+        gap: 0.8rem;
+         margin-top: 0.5rem;
+    }
+
+     .sec2, .sec3 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+     .sec1 h2 {
+        font-size: 1.5rem;
+    }
+
+     .sec1 p {
+        font-size: 1rem;
+     }
+}
+
+@media (max-width: 480px) {
+    .logo {
+        font-size: 1.2rem;
+    }
+
+     .btn, .action-buttons button {
+        width: 100%;
+        padding: 1rem;
+         font-size: 1rem;
+     }
+
+    .card, .card2 {
+        max-width: 100%;
+    }
+
+     .sec1 {
+        padding: 2rem 1rem;
+    }
+
+    .recent {
+        padding: 1rem;
+    }
+}
